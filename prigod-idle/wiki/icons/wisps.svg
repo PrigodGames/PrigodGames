@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- spectral "wisp" flame — the Ghost-gacha pull currency (teal, to read apart from the purple orb) -->
+  <!-- soft outer glow -->
+  <ellipse cx="63" cy="62" rx="40" ry="50" fill="#3fc6d6" opacity="0.18"/>
+  <!-- outer flame body (dark outline) -->
+  <path d="M64 12 C 85 38, 97 60, 86 84 C 80 100, 71 108, 64 108 C 57 108, 48 100, 42 84 C 31 60, 43 38, 64 12 Z"
+        fill="#1f8a99" stroke="#0d3b40" stroke-width="6" stroke-linejoin="round"/>
+  <!-- inner flame -->
+  <path d="M64 28 C 79 46, 87 62, 79 82 C 74 96, 68 100, 64 100 C 60 100, 54 96, 49 82 C 41 62, 49 46, 64 28 Z"
+        fill="#3fc6d6"/>
+  <!-- bright core -->
+  <ellipse cx="62" cy="68" rx="15" ry="21" fill="#bff0f6"/>
+  <!-- top-left sheen -->
+  <ellipse cx="53" cy="50" rx="7" ry="13" fill="#eafcff" opacity="0.85" transform="rotate(-22 53 50)"/>
+  <!-- sparkle -->
+  <path d="M90 36 Q90 46 100 46 Q90 46 90 56 Q90 46 80 46 Q90 46 90 36 Z" fill="#eafcff"/>
+  <!-- trailing wisp dots -->
+  <circle cx="64" cy="116" r="4" fill="#3fc6d6"/>
+  <circle cx="58" cy="124" r="2.4" fill="#3fc6d6" opacity="0.8"/>
+</svg>
